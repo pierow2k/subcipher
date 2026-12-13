@@ -47,13 +47,13 @@ OPTIONS
 
 Cipher flags are local to their cipher commands:
 
-| Command | Flag | Description |
-| ------- | ---- | ----------- |
-| `caesar` | `-s`, `--shift int` | Required Caesar shift; zero and negative shifts are accepted |
-| `vigenere` | `-k`, `--key string` | Vigenère cipher key |
-| `vigenere` | `--keyfile string` | Path to a file containing the Vigenère key |
-| Any command | `-h`, `--help` | Show help for that command |
-| Root | `-v`, `--version` | Show version |
+| Command     | Flag                 | Description                                             |
+| ----------- | -------------------- | ------------------------------------------------------- |
+| `caesar`    | `-s`, `--shift int`  | Required Caesar shift; explicitly pass `0` for no shift |
+| `vigenere`  | `-k`, `--key string` | Vigenère cipher key                                     |
+| `vigenere`  | `--keyfile string`   | Path to a file containing the Vigenère key              |
+| Any command | `-h`, `--help`       | Show help for that command                              |
+| Root        | `-v`, `--version`    | Show version                                            |
 
 Vigenère requires exactly one of `--key` or `--keyfile`. Neither value may
 be empty. Key-file contents are trimmed before use and must not be empty.

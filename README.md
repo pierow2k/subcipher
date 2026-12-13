@@ -3,7 +3,7 @@
 
 ![subcipher Banner](./assets/subcipher_banner.png)
 
-**A simple command-line tool for classic substitution ciphers.**
+**A command-line tool for classic substitution ciphers.**
 
 ## Table of Contents
 
@@ -37,7 +37,7 @@ You can pass plaintext/ciphertext directly as an argument or pipe it via `stdin`
 
 ### Cipher selection & flags
 
-Choose a cipher explicitly after the operation:
+Choose a cipher after the operation:
 
 - **Atbash**: `subcipher encrypt atbash` or `subcipher decrypt atbash`.
   No key or shift is needed. Atbash mirrors ASCII letters (`A` ↔ `Z`, `B` ↔ `Y`),
@@ -51,13 +51,13 @@ Choose a cipher explicitly after the operation:
 
 Cipher flags are available only on their corresponding cipher commands.
 
-| Command | Flag | Description |
-| ------- | ---- | ----------- |
-| `caesar` | `-s`, `--shift int` | Required Caesar shift; explicitly pass `0` for no shift |
-| `vigenere` | `-k`, `--key string` | Vigenère cipher key |
-| `vigenere` | `--keyfile string` | Path to a file containing the Vigenère key |
-| Any command | `-h`, `--help` | Show help for that command |
-| Root | `-v`, `--version` | Show version |
+| Command     | Flag                 | Description                                             |
+| ----------- | -------------------- | ------------------------------------------------------- |
+| `caesar`    | `-s`, `--shift int`  | Required Caesar shift; explicitly pass `0` for no shift |
+| `vigenere`  | `-k`, `--key string` | Vigenère cipher key                                     |
+| `vigenere`  | `--keyfile string`   | Path to a file containing the Vigenère key              |
+| Any command | `-h`, `--help`       | Show help for that command                              |
+| Root        | `-v`, `--version`    | Show version                                            |
 
 Use `subcipher encrypt --help` to list ciphers and
 `subcipher encrypt vigenere --help` to see that cipher's options.
