@@ -34,11 +34,7 @@ Temporary Items
 /_WIP
 /bin
 /dist
-/doc/callvis
-/doc/coverage
-/doc/subcipher.1
-/doc/subcipher.1.pdf
-/doc/vigenerecipher.1
-/doc/vigenerecipher.1.pdf
+/doc/*
+!/doc/subcipher.1.md
 /internal/oldciphers/testdata/fuzz
 Makefile
