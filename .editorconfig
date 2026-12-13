@@ -1,27 +1,38 @@
 # https://editorconfig.org/
-# rev 2025-02-09
-
+# Revised 2026-12-13
 root = true
 
+# Default: Google-style two-space indentation
 [*]
-insert_final_newline = true
 charset = utf-8
+end_of_line = lf
+insert_final_newline = true
 trim_trailing_whitespace = true
-indent_style = tab
-indent_size = 2
-
-[{Makefile,go.mod,go.sum,*.go,.gitmodules}]
-indent_style = tab
-indent_size = 4
-
-[*.json]
 indent_style = space
 indent_size = 2
-tab_width = 2
 
-[*.md]
+# Go: gofmt uses tabs with eight-column tab stops
+[{*.go,go.mod}]
+indent_style = tab
+indent_size = tab
+tab_width = 8
+
+# Makefiles: recipe lines require tabs
+[{Makefile,makefile,GNUmakefile,*.mk,*.make,*.makefile}]
+indent_style = tab
+indent_size = tab
+tab_width = 4
+
+# Git configuration
+[.gitmodules]
+indent_style = tab
+indent_size = tab
+tab_width = 4
+
+# Python: four-space indentation
+[*.{py,pyi}]
 indent_size = 4
+
+# Markdown: preserve trailing spaces for hard line breaks
+[*.{md,mdx}]
 trim_trailing_whitespace = false
-
-[Dockerfile]
-indent_size = 4
